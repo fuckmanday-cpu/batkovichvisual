@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "batkovichvisual",
+  "version": "${version}",
+  "name": "BatkovichVisual",
+  "description": "A clean, atmospheric client-side HUD for Minecraft.",
+  "authors": ["Batkovich"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["ru.batkovich.visual.BatkovichVisual"] },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
